@@ -1,0 +1,6 @@
+@VoiceAssistantAPI_HostAddress = http://localhost:5134
+
+GET {{VoiceAssistantAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

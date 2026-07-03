@@ -1,0 +1,55 @@
+##################################
+# Frontend
+##################################
+
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.angular/
+Frontend/.cache/
+Frontend/.vscode/
+Frontend/dist-ssr
+Frontend/*.local
+Frontend/.env
+
+##################################
+# Backend
+##################################
+
+Backend/EchoChatAPI/bin/
+Backend/EchoChatAPI/obj/
+Backend/EchoChatAPI/.vs/
+Backend/EchoChatAPI/.vscode/
+Backend/EchoChatAPI/Properties/launchSettings.json
+Backend/EchoChatAPI/appsettings.json
+Backend/EchoChatAPI/appsettings.development.json
+
+##################################
+# Visual Studio
+##################################
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+##################################
+# Logs
+##################################
+
+*.log
+
+##################################
+# OS Files
+##################################
+
+.DS_Store
+Thumbs.db
+
+##################################
+# Environment files
+##################################
+
+.env
+.env.*
+
+EchoChat-Demo-Video.mp4
